@@ -115,7 +115,7 @@ const config: Config = {
         },
         {
           href: 'https://tscircuit.com/trending',
-          label: 'Find Packages',
+          label: 'Try Online',
           position: 'right',
         },
         {
